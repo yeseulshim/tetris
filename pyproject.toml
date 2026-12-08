@@ -1,0 +1,14 @@
+[project]
+name = "tetris"
+version = "0.1.0"
+description = "Single Page Application Web Tetris"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+tetris = "tetris:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
